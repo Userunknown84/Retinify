@@ -1,2 +1,7 @@
 .env
 /model
+resnet-diabetes.ipynb
+resnet-glaucoma.ipynb
+resnet-hypertension.ipynb
+resnet-myopia.ipynb
+resnet.ipynb
